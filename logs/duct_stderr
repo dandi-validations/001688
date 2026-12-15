@@ -1,0 +1,30 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:44:52,740 [    INFO] Validating 3 files
+2026-12-15 02:45:01,225 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:02,380 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:02,499 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:03,747 [    INFO] [1/3] sub-Godzilla/sub-Godzilla_ses-20221116-8-godzilla-speed10-incline00_behavior+ecephys.nwb: 12 issues
+2026-12-15 02:45:05,744 [    INFO] [2/3] sub-Godzilla/sub-Godzilla_ses-20221116-9-godzilla-speed10-incline00_behavior+ecephys.nwb: 12 issues
+2026-12-15 02:45:05,760 [    INFO] [3/3] sub-Godzilla/sub-Godzilla_ses-20221116-5-godzilla-speed10-incline00_behavior+ecephys.nwb: 12 issues
+2026-12-15 02:45:06,301 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 39
+By severity:
+  WARNING: 36
+  INFO: 3
+By validator:
+  nwbinspector: 36
+  dandi: 3
+By standard:
+  N/A: 36
+  DANDI-LAYOUT: 3
+2026-12-15 02:45:06,302 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.44.50Z-4573.log
+2026-12-15 02:45:07,180 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.45.07Z-6077.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
